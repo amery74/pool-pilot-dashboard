@@ -4,6 +4,11 @@
 
 # Pool Pilot Dashboard
 
+> [!IMPORTANT]
+> À partir de **Pool Pilot v1.5.0**, cette carte est directement intégrée dans l'intégration [ha-poolpilot](https://github.com/amery74/ha-poolpilot).
+> Ce dépôt reste disponible pour l'historique et les anciennes installations autonomes, mais il n'est plus nécessaire pour les nouvelles installations.
+> Les utilisateurs existants peuvent passer à Pool Pilot v1.5.0 puis retirer ce dépôt personnalisé de HACS.
+
 **Pool Pilot Dashboard** est une carte Lovelace complète pour piloter et visualiser une piscine avec Home Assistant et l’intégration Pool Pilot.
 
 Elle regroupe dans une interface mobile : mesures, filtration, chauffage, alertes, conseils, carnet d’entretien, test bandelette, Pool House, balance de Taylor et paramètres avancés.
